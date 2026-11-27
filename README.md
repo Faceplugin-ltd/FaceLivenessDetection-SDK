@@ -34,6 +34,16 @@ The active flow runs the passive gate **first**. Below the threshold the attempt
 
 Active liveness is **mobile only**. The Windows and Docker servers score one JPEG and are passive only.
 
+## Screenshots
+
+| Active (mobile) | Passive (mobile) |
+| --------------- | ---------------- |
+| <p align="center"><img src="https://raw.githubusercontent.com/Faceplugin-ltd/faceplugin-assets/main/screenshots/face-liveness/mobile/active_result.png" alt="FacePlugin Face Liveness — Active liveness result: anti-spoofing gate and challenges passed" width="220"/></p> | <p align="center"><img src="https://raw.githubusercontent.com/Faceplugin-ltd/faceplugin-assets/main/screenshots/face-liveness/mobile/passive.png" alt="FacePlugin Face Liveness — Passive liveness: live camera anti-spoofing with liveness, quality and pose" width="220"/></p> |
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Faceplugin-ltd/faceplugin-assets/main/screenshots/face-liveness/desktop/demo-ui.png" width="720" alt="FacePlugin Face Liveness demo — Real/Spoof result with score and Pass"/>
+</p>
+
 ## Choose your platform
 
 | Platform | Repository | Modes |
