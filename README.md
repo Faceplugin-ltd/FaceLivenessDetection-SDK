@@ -70,10 +70,10 @@ Internal PAD evaluation following **ISO/IEC 30107-3**, passive mode at the defau
 
 | Measure | Phone (on-device) | Server (HTTP API) |
 | ------- | ----------------- | ----------------- |
-| **BPCER** — a real face rejected | **0.75%** | **0.75%** |
+| **BPCER** — a real face rejected | **3.3%** | **3.3%** |
 | **APCER** — an attack accepted | **0%** | **0%** |
 
-At this operating point both platforms accepted **no attack presentation** (**APCER 0%**) and rejected **0.75%** of genuine presentations (**BPCER**). Both rates move with the threshold.
+At this operating point both platforms accepted **no attack presentation** (**APCER 0%**) and rejected **3.3%** of genuine presentations (**BPCER**). Both rates move with the threshold.
 
 > This is an internal FacePlugin QA evaluation, not an independent laboratory result. These figures are **not** an iBeta certification claim. A 0% APCER means no acceptance was *observed* among the attack presentations in this run. Ask us for the full PAD report, or for a run at your own threshold on the devices you plan to ship.
 
